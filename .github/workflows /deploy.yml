@@ -1,4 +1,4 @@
-name: Deploy App Config to Cloudflare Pages
+name: Deploy App Config (Update) to Cloudflare Pages
 
 on:
   push:

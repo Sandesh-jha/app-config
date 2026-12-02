@@ -1,8 +1,8 @@
 {
   "update_enabled": true,
-  "force_update": true,
+  "force_update": false,
   "target_version": 2,
-  "title": "Update Available",
-  "message": "Please update Dalerivo",
+  "title": " NewUpdate Available",
+  "message": "Please update Dalerivo to get new features product.",
   "apk_url": "https://google.com"
 }

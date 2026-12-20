@@ -1,7 +1,7 @@
 {
   "update_enabled": true,
   "force_update": true,
-  "target_version": 6,
+  "target_version": 5,
   "title": " New Update Available",
   "message": "Please update Dalerivo to get new features product.",
   "apk_url": "https://play.google.com/store/apps/details?id=np.com.sandeshjha.app.dalerivo"

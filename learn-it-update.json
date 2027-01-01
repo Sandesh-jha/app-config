@@ -1,8 +1,8 @@
 {
-  "update_enabled": false,
-  "force_update": false,
-  "target_version": 6,
+  "update_enabled": true,
+  "force_update": true,
+  "target_version": 7,
   "title": " New Update Available",
-  "message": "Internal Update only",
+  "message": "Status bar and Navigation Bar fixed. Update it now.",
   "apk_url": "https://play.google.com/store/apps/details?id=np.com.sandeshjha.app.dalerivo"
 }
